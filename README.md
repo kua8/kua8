@@ -14,7 +14,7 @@ Building <a href="https://github.com/kua8/Nectar">Nectar</a>, a notch and dock f
 
 <div align="center">
 
-<a href="https://github.com/kua8?tab=repositories"><img src="stats-card.svg?v=1" width="48%" alt="Total stars, downloads, and forks across all repositories" /></a>&nbsp;&nbsp;&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com/?user=kua8&background=0D1117&border=30363D&stroke=F9A826&ring=F9A826&fire=F9A826&currStreakLabel=F9A826&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=8B949E&border_radius=8&cache_seconds=86400" width="48%" alt="GitHub contribution streak" />
+<a href="https://github.com/kua8?tab=repositories"><img src="stats-card.svg?v=1" width="48%" alt="Total stars, downloads, and forks across all repositories" /></a>&nbsp;&nbsp;&nbsp;<img src="streak-card.svg?v=1" width="48%" alt="Total contributions, current streak, and longest streak" />
 
 <br /><br />
 
