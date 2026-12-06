@@ -1,4 +1,5 @@
 import json
+import math
 import os
 import random
 import subprocess
@@ -20,14 +21,82 @@ RESET = "\x1b[0m"
 
 WHITE = "\x1b[37m"
 
-LOGO = [
-    f"{CYAN} |'''|    /''''''/",
-    f"{CYAN} |'''|  /''''''/",
-    f"{CYAN} |'''|/''''''/",
-    f"{CYAN} |'''|{WHITE}\\......\\",
-    f"{CYAN} |'''|{WHITE} \\.......\\",
-    f"{CYAN} |'''|{WHITE}  \\........\\",
-]
+# Pixel K from kua8.lol: (col, row) cells on a 5x7 grid, amber accent pixel top right
+K_PIXELS = [(0, 0), (4, 0), (0, 1), (3, 1), (0, 2), (2, 2), (0, 3), (1, 3),
+            (0, 4), (2, 4), (0, 5), (3, 5), (0, 6), (4, 6)]
+K_ACCENT = (4, 0)
+
+
+FRAME_MS = 1000 / 15
+BG = (13, 17, 23)
+WHITE_PX = (237, 237, 237)
+ACCENT_PX = (249, 168, 38)
+CELL, GAP = 22, 3
+PITCH = CELL + GAP
+
+
+def mix(c1, c2, t):
+    return tuple(round(a + (b - a) * t) for a, b in zip(c1, c2))
+
+
+def make_k_image(path, state):
+    """state: list of (x, y, alpha, accent_amount); pixels missing from it are not drawn."""
+    from PIL import Image, ImageDraw
+    img = Image.new("RGB", (5 * PITCH - GAP, 7 * PITCH - GAP), BG)
+    draw = ImageDraw.Draw(img)
+    for x, y, alpha, ov in state:
+        color = mix(mix(BG, WHITE_PX, alpha), ACCENT_PX, min(1, ov))
+        draw.rectangle([x * PITCH, y * PITCH, x * PITCH + CELL - 1, y * PITCH + CELL - 1], fill=color)
+    img.save(path)
+
+
+def k_animate(start, total, pos):
+    """Paint the pixel K onto every frame from `start` on, so it never stops moving.
+
+    Intro: pixels pop in at random moments in 3 steps (like the logo on kua8.lol).
+    After that: every pixel keeps breathing between shades, and every few seconds a
+    glow sweeps across and flashes the pixels amber (like the footer watermark).
+    """
+    from PIL import Image
+    delays = {p: random.uniform(0, 1100) for p in K_PIXELS}
+    phase = {p: random.random() for p in K_PIXELS}
+    period = {p: random.uniform(1100, 2000) for p in K_PIXELS}
+    last_flash = {p: -9999 for p in K_PIXELS}
+    radius = PITCH * 3.2
+    w, h = 5 * PITCH, 7 * PITCH
+    cycle = 75  # frames between sweeps
+    for n in range(start + 1, total + 1):
+        f = n - start - 1
+        now = f * FRAME_MS
+        c = f % cycle
+        travel = min(1, c / (cycle * 0.6))
+        px = -PITCH * 3 + travel * (w + PITCH * 6)
+        py = h / 2 + (travel - 0.5) * PITCH * 2
+        sweeping = c < cycle * 0.6 + 4
+        state = []
+        for p in K_PIXELS:
+            prog = (now - delays[p]) / 240
+            if prog < 0:
+                continue
+            pop = 0.3 if prog < 0.34 else (0.65 if prog < 0.67 else 1)
+            shade = 0.62 + 0.38 * math.sin(2 * math.pi * (now / period[p] + phase[p]))
+            cx, cy = p[0] * PITCH + CELL / 2, p[1] * PITCH + CELL / 2
+            d = ((cx - px) ** 2 + (cy - py) ** 2) ** 0.5
+            g = max(0, 1 - d / radius) if sweeping else 0
+            g = g * g * (3 - 2 * g)
+            if g > 0.4 and now - last_flash[p] > 1100:
+                last_flash[p] = now
+            ft = (now - last_flash[p]) / 480
+            flash = (1 if ft < 0.5 else 0.35) if 0 <= ft < 1 else 0
+            ov = 0.9 * g + flash + (0.55 + 0.3 * shade if p == K_ACCENT else 0)
+            state.append((p[0], p[1], pop * max(shade, g), ov * pop))
+        make_k_image("k_frame.png", state)
+        k = Image.open("k_frame.png")
+        path = f"frames/frame_{n}.png"
+        with Image.open(path) as base:
+            base = base.convert("RGB")
+            base.paste(k, pos)
+            base.save(path)
 
 
 def gh_json(path):
@@ -82,12 +151,10 @@ def fetch(t, stars, downloads):
     t.gen_text(f"{GREEN}neofetch{RESET}", 1, count=3, contin=True)
     t.toggle_show_cursor(False)
 
-    for i, line in enumerate(LOGO):
-        t.gen_text(f"{line}{RESET}", 5 + i, 3)
+    k_start = t._Terminal__frame_count
 
     rows = [
-        ("Role", "System Engineer"),
-        ("Roots", "Front-End Developer"),
+        ("Site", "kua8.lol"),
         ("Uptime", "17 years"),
         ("Location", "Vienna, Austria"),
         ("Homelab", "Proxmox VE, 20+ self-hosted services"),
@@ -102,6 +169,7 @@ def fetch(t, stars, downloads):
     t.gen_text("-" * 12, 4, 24, count=2, contin=True)
     for i, (key, value) in enumerate(rows):
         t.gen_text(f"{CYAN}{key + ':':<12}{RESET}{value}", 5 + i, 24, count=3, contin=True)
+    return k_start
 
 
 def projects(t):
@@ -114,7 +182,7 @@ def projects(t):
     t.gen_text(f"{CYAN}nexus-mods/{RESET}  C# mods for Unity games", 20, count=3)
     t.gen_prompt(22)
     t.toggle_show_cursor(True)
-    t.clone_frame(60)
+    t.clone_frame(90)
 
 
 def main():
@@ -125,8 +193,10 @@ def main():
     t.set_fps(15)
     boot(t)
     login(t)
-    fetch(t, stars, downloads)
+    k_start = fetch(t, stars, downloads)
     projects(t)
+    x1, y1, _, _ = t.cursor_to_box(5, 3, 1, 1, True, True)
+    k_animate(k_start, t._Terminal__frame_count, (x1, y1))
 
     subprocess.run(
         [
