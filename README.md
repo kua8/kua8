@@ -1,11 +1,34 @@
-<div align="center">
+<a href="https://kua8.lol"><img src="banner.webp" width="100%" alt="Kua in large black letters, with the Nectar, Rivoli and Postmortem logos floating in front" /></a>
 
-<a href="https://kua8.lol"><img src="hero.svg" width="100%" alt="Kua: system engineer in Vienna, building Nectar" /></a>
+<br />
 
-<a href="https://www.nexusmods.com/profile/kua8"><img src="downloads.svg" width="32.6%" alt="90k Nexus Mods downloads, 155,561 from GitHub releases" /></a> <a href="https://github.com/kua8?tab=repositories"><img src="stars.svg" width="32.6%" alt="272 stars, 45 forks" /></a> <a href="https://github.com/kua8"><img src="card-contributions.svg" width="32.6%" alt="2,526 contributions in the last year" /></a>
+### I rebuild the parts of Windows that get on your nerves.
 
-<a href="https://github.com/kua8/Nectar"><img src="app-nectar.svg" width="15.8%" alt="Nectar" /></a> <a href="HOMELAB.md"><img src="app-homelab.svg" width="15.8%" alt="Homelab" /></a> <a href="https://kua8.lol"><img src="app-portfolio.svg" width="15.8%" alt="Portfolio" /></a> <a href="https://www.rust-lang.org"><img src="app-rust.svg" width="15.8%" alt="Rust" /></a> <a href="https://tauri.app"><img src="app-tauri.svg" width="15.8%" alt="Tauri" /></a> <a href="https://www.nexusmods.com/profile/kua8"><img src="app-nexusmods.svg" width="15.8%" alt="Nexus Mods" /></a>
+<br />
 
-<a href="https://github.com/kua8"><img src="activity.svg" width="100%" alt="Contribution activity, last 6 months" /></a>
+<a href="https://github.com/kua8/Nectar"><img src="icons/nectar.svg" width="48" height="48" align="left" alt="" /></a>
 
-</div>
+**[Nectar](https://github.com/kua8/Nectar)** replaces the taskbar<br />
+A physics-animated notch and dock.
+
+<br />
+
+<a href="https://github.com/kua8/Rivoli"><img src="icons/rivoli.svg" width="48" height="48" align="left" alt="" /></a>
+
+**[Rivoli](https://github.com/kua8/Rivoli)** replaces Settings<br />
+Shows what changed, what it was before, and puts it back.
+
+<br />
+
+<a href="https://github.com/kua8/postmortem"><img src="icons/postmortem.svg" width="48" height="48" align="left" alt="" /></a>
+
+**[Postmortem](https://github.com/kua8/postmortem)** replaces Event Viewer<br />
+Tells you why your PC crashed, in plain English.
+
+<br />
+
+I'm a system engineer in Vienna who started out in frontend. I design these apps and write them too.
+
+All three are free, open source and written mostly in Rust, with no telemetry.
+
+[Website](https://kua8.lol) &nbsp;·&nbsp; [Email](mailto:contact@kua8.lol) &nbsp;·&nbsp; [Homelab](HOMELAB.md) &nbsp;·&nbsp; [Game mods](https://www.nexusmods.com/profile/kua8)
