@@ -28,7 +28,7 @@ I'm a system engineer in Vienna who started out in frontend. I design these apps
 
 <br />
 
-<a href="https://github.com/kua8/Rivoli"><img src="icons/rivoli.svg" width="48" height="48" align="left" alt="" /></a><a href="https://github.com/kua8/Rivoli/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="48" align="right" alt="Download Rivoli" /></picture></a><b><a href="https://github.com/kua8/Rivoli">Rivoli</a></b><br />Replaces Settings. Shows what changed, what it was before, and puts it back.
+<a href="https://github.com/kua8/Rivoli"><img src="icons/rivoli.svg" width="48" height="48" align="left" alt="" /></a><a href="https://rivoli.kua8.lol/#get"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="48" align="right" alt="Download Rivoli" /></picture></a><b><a href="https://github.com/kua8/Rivoli">Rivoli</a></b><br />Replaces Settings. Shows what changed, what it was before, and puts it back.
 
 <br clear="all" />
 
