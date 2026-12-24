@@ -1,4 +1,4 @@
-<a href="https://kua8.lol/homelab.html"><img src="homelab.webp" width="100%" alt="Homelab. Take it apart in 3D: a server with each app in its own glass box on top" /></a>
+<a href="https://kua8.lol/homelab/"><img src="homelab.webp" width="100%" alt="Homelab. Take it apart in 3D: a server with each app in its own glass box on top" /></a>
 
 <br />
 

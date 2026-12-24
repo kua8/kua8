@@ -8,7 +8,7 @@ I'm a system engineer in Vienna who started out in frontend. I design these apps
 
 <p>
 <a href="https://kua8.lol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/website-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/website-light.webp" /><img src="profile/buttons/website-dark.webp" width="114" height="40" alt="Website" /></picture></a>
-<a href="https://kua8.lol/homelab.html"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/homelab-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/homelab-light.webp" /><img src="profile/buttons/homelab-dark.webp" width="119" height="40" alt="Homelab" /></picture></a>
+<a href="https://kua8.lol/homelab/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/homelab-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/homelab-light.webp" /><img src="profile/buttons/homelab-dark.webp" width="119" height="40" alt="Homelab" /></picture></a>
 <a href="https://www.nexusmods.com/profile/kua8"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/game-mods-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/game-mods-light.webp" /><img src="profile/buttons/game-mods-dark.webp" width="140" height="40" alt="Game mods" /></picture></a>
 <a href="mailto:contact@kua8.lol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/email-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/email-light.webp" /><img src="profile/buttons/email-dark.webp" width="96" height="40" alt="Email" /></picture></a>
 <a href="https://github.com/sponsors/kua8"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/sponsor-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/sponsor-light.webp" /><img src="profile/buttons/sponsor-dark.webp" width="116" height="40" alt="Sponsor" /></picture></a>
@@ -48,7 +48,7 @@ All three are free, open source and written mostly in Rust, with no telemetry.
 
 <br />
 
-<a href="https://kua8.lol/homelab.html"><img src="homelab.webp" width="100%" alt="Homelab. Take it apart in 3D: a server with each app in its own glass box on top" /></a>
+<a href="https://kua8.lol/homelab/"><img src="homelab.webp" width="100%" alt="Homelab. Take it apart in 3D: a server with each app in its own glass box on top" /></a>
 
 <br />
 
