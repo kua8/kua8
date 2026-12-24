@@ -20,9 +20,7 @@ I'm a system engineer in Vienna who started out in frontend. I design these apps
 
 <br />
 
-<a href="https://github.com/kua8/Nectar"><img src="icons/nectar.svg" width="48" height="48" align="left" alt="" /></a><a href="https://nectar.kua8.lol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="40" align="right" alt="Download Nectar" /></picture></a>
-
-**[Nectar](https://github.com/kua8/Nectar)**<br />Replaces the taskbar with a physics-animated notch and dock.
+<a href="https://github.com/kua8/Nectar"><img src="icons/nectar.svg" width="48" height="48" align="left" alt="" /></a><a href="https://nectar.kua8.lol"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="48" align="right" alt="Download Nectar" /></picture></a><b><a href="https://github.com/kua8/Nectar">Nectar</a></b><br />Replaces the taskbar with a physics-animated notch and dock.
 
 <br clear="all" />
 
@@ -30,9 +28,7 @@ I'm a system engineer in Vienna who started out in frontend. I design these apps
 
 <br />
 
-<a href="https://github.com/kua8/Rivoli"><img src="icons/rivoli.svg" width="48" height="48" align="left" alt="" /></a><a href="https://github.com/kua8/Rivoli/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="40" align="right" alt="Download Rivoli" /></picture></a>
-
-**[Rivoli](https://github.com/kua8/Rivoli)**<br />Replaces Settings. Shows what changed, what it was before, and puts it back.
+<a href="https://github.com/kua8/Rivoli"><img src="icons/rivoli.svg" width="48" height="48" align="left" alt="" /></a><a href="https://github.com/kua8/Rivoli/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="48" align="right" alt="Download Rivoli" /></picture></a><b><a href="https://github.com/kua8/Rivoli">Rivoli</a></b><br />Replaces Settings. Shows what changed, what it was before, and puts it back.
 
 <br clear="all" />
 
@@ -40,9 +36,7 @@ I'm a system engineer in Vienna who started out in frontend. I design these apps
 
 <br />
 
-<a href="https://github.com/kua8/postmortem"><img src="icons/postmortem.svg" width="48" height="48" align="left" alt="" /></a><a href="https://github.com/kua8/postmortem/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="40" align="right" alt="Download Postmortem" /></picture></a>
-
-**[Postmortem](https://github.com/kua8/postmortem)**<br />Replaces Event Viewer. Tells you why your PC crashed, in plain English.
+<a href="https://github.com/kua8/postmortem"><img src="icons/postmortem.svg" width="48" height="48" align="left" alt="" /></a><a href="https://github.com/kua8/postmortem/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/download-light.webp" /><img src="profile/buttons/download-dark.webp" width="127" height="48" align="right" alt="Download Postmortem" /></picture></a><b><a href="https://github.com/kua8/postmortem">Postmortem</a></b><br />Replaces Event Viewer. Tells you why your PC crashed, in plain English.
 
 <br clear="all" />
 
