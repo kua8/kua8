@@ -52,10 +52,10 @@ All three are free, open source and written mostly in Rust, with no telemetry.
 
 <br />
 
-<a href="https://github.com/sonder-studio"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="sonder-still-phone.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="sonder-still.webp" /><source media="(max-width: 600px)" srcset="sonder-phone.webp" /><img src="sonder.webp" width="100%" alt="Sonder Studio, everyone is someone: a blurred crowd walks past one person in an orange coat and hat" /></picture></a>
+<a href="https://madebysonder.eu"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="sonder-still-phone.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="sonder-still.webp" /><source media="(max-width: 600px)" srcset="sonder-phone.webp" /><img src="sonder.webp" width="100%" alt="Sonder Studio, everyone is someone: a blurred crowd walks past one person in an orange coat and hat" /></picture></a>
 
 <br />
 
 Sonder is my studio. It's small, and it makes apps with care.
 
-<a href="https://github.com/sonder-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/studio-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/studio-light.webp" /><img src="profile/buttons/studio-dark.webp" width="158" height="40" alt="See the studio" /></picture></a>
+<a href="https://madebysonder.eu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/studio-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/studio-light.webp" /><img src="profile/buttons/studio-dark.webp" width="158" height="40" alt="See the studio" /></picture></a>
