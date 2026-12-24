@@ -52,24 +52,10 @@ All three are free, open source and written mostly in Rust, with no telemetry.
 
 <br />
 
-<a href="https://github.com/sonder-studio"><img src="sonder.webp" width="100%" alt="Sonder Studio, everyone is someone: a blurred crowd walks past one person in a hat who stands still and sharp" /></a>
+<a href="https://github.com/sonder-studio"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="sonder-still-phone.webp" /><source media="(prefers-reduced-motion: reduce)" srcset="sonder-still.webp" /><source media="(max-width: 600px)" srcset="sonder-phone.webp" /><img src="sonder.webp" width="100%" alt="Sonder Studio, everyone is someone: a blurred crowd walks past one person in an orange coat and hat" /></picture></a>
 
 <br />
 
 Sonder is my studio. It's small, and it makes apps with care.
 
 <a href="https://github.com/sonder-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/studio-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/studio-light.webp" /><img src="profile/buttons/studio-dark.webp" width="158" height="40" alt="See the studio" /></picture></a>
-
-<br />
-
-<img src="profile/line.svg" width="100%" height="1" alt="" />
-
-<br />
-
-<a href="https://kua8.lol/homelab/"><img src="homelab.webp" width="100%" alt="Homelab. Take it apart in 3D: a server with each app in its own glass box on top" /></a>
-
-<br />
-
-The server at home that runs my files, my media and my website.
-
-<a href="HOMELAB.md"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/buttons/whats-on-it-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="profile/buttons/whats-on-it-light.webp" /><img src="profile/buttons/whats-on-it-dark.webp" width="165" height="40" alt="Everything on it" /></picture></a>
